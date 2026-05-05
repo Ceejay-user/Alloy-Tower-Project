@@ -1,1 +1,7 @@
 data/
+mlartifacts/
+.venv/
+__pycache__/
+mlflow.db
+shap_importance.png
+shap_summary.png
